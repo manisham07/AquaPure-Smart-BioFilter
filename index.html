@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaPure Smart Bio-Filter — HYDROINNOVATORS | SDG 6</title>
+  <meta name="description" content="AquaPure Smart Bio-Filter by Team HYDROINNOVATORS: A solar-assisted Moringa and activated coconut biochar filtration prototype with ESP32 IoT safety shutoff, built for SDG 6 – Clean Water and Sanitation." />
+
+  <!-- Fonts with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="AquaPure Smart Bio-Filter home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+            <path d="M8.5 14.5a3.5 3.5 0 0 0 4.5 2.5" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          AquaPure
+          <span>HYDROINNOVATORS</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#results">Results</a>
+        <a href="#impact">Impact</a>
+        <a href="#journey">Journey</a>
+        <a href="#team">Team</a>
+      </nav>
+
+      <div class="nav-cta">
+        <span class="nav-sdg-tag">SDG 6</span>
+        <a href="#contact" class="btn btn-primary btn-sm">Feedback</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#problem">Problem Statement</a>
+    <a href="#solution">Proposed Solution</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#hardware">Hardware &amp; Technology</a>
+    <a href="#results">Testing Results</a>
+    <a href="#comparison">Comparison</a>
+    <a href="#objectives">Objectives</a>
+    <a href="#impact">Sustainability Impact</a>
+    <a href="#journey">Development Journey</a>
+    <a href="#team">Our Team</a>
+    <a href="#future">Future Scope</a>
+    <a href="#contact">Contact &amp; Feedback</a>
+  </nav>
+
+  <main id="top">
+    <!-- 2. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-caustics" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="sdg-badge">
+            <span class="sdg-num">SDG 6</span>
+            <span class="sdg-badge-text">Clean Water &amp; Sanitation</span>
+          </div>
+
+          <h1 class="hero-title">
+            AquaPure <span class="accent">Smart Bio-Filter</span>
+          </h1>
+          <p class="hero-subtitle">
+            Smart Technology. Natural Filtration. Safe Drinking Water.
+          </p>
+          <p class="hero-desc">
+            A solar-assisted Moringa and activated coconut biochar water purification prototype enhanced with ESP32 real-time monitoring and automatic solenoid valve safety shutoff—engineered to address groundwater stress in rural Noyyal Basin communities.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#solution" class="btn btn-primary">
+              Explore Our Innovation
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary-dark">
+              How It Works
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span class="hero-meta-val">0.72 NTU</span>
+              <span class="hero-meta-label">
+                Observed Turbidity
+                <span class="status-pill dark-observed">Observed</span>
+              </span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-val">96.4%</span>
+              <span class="hero-meta-label">
+                Clarity Improvement
+                <span class="status-pill dark-observed">Observed</span>
+              </span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-val">1.4 sec</span>
+              <span class="hero-meta-label">
+                Valve Auto-Shutoff
+                <span class="status-pill dark-observed">Observed</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-float-card hero-float-top">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <div>
+              <div class="float-title">pH 7.3</div>
+              <div class="float-sub">Observed Prototype (6.5–8.5 target)</div>
+            </div>
+          </div>
+
+          <div class="hero-image-frame">
+            <img src="assets/hero-system.jpg" alt="AquaPure Smart Bio-Filter three-column solar-assisted bio-filtration prototype with ESP32 IoT module and solenoid valve" />
+            <div class="hero-image-overlay" aria-hidden="true"></div>
+            <div class="hero-image-caption">
+              <span>Three-Column Bio-Filter + ESP32 Safety Core</span>
+              <span class="status-pill dark-target">Prototype Concept Visual</span>
+            </div>
+          </div>
+
+          <div class="hero-float-card hero-float-bottom">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <div>
+              <div class="float-title">Zero Reject Water</div>
+              <div class="float-sub">Natural bio-media • Solar-assisted</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,38 C240,8 480,68 720,38 C960,8 1200,66 1440,34 L1440,70 L0,70 Z" fill="#ffffff" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Data Transparency Legend Strip -->
+    <div class="disclosure-bar">
+      <div class="container disclosure-inner">
+        <span><strong>Transparency Guide:</strong> All figures on this site are tagged by source category. Prototype results are non-certified lab/bench observations.</span>
+        <div class="disclosure-legend">
+          <span class="status-pill observed">Observed</span>
+          <span class="status-pill target">Design Target</span>
+          <span class="status-pill projected">Projected Impact</span>
+          <span class="status-pill context">Field / Global Context</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. PROBLEM STATEMENT -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="problem-grid reveal">
+          <div>
+            <span class="eyebrow">Problem Statement</span>
+            <h2 class="section-title">Groundwater Stress in Rural Noyyal Basin Communities</h2>
+            <p class="section-lead">
+              Textile dyeing and finishing runoff around the Noyyal Basin places heavy pressure on local groundwater aquifers. Rural and peri-urban families often rely on borewells with elevated dissolved solids and suspended particulates, yet conventional purification options waste large volumes of water or depend on uninterrupted grid electricity.
+            </p>
+
+            <div class="problem-points">
+              <div class="problem-point">
+                <div class="point-icon warn" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div>
+                  <h4>Textile Runoff Contamination</h4>
+                  <p>Industrial discharge infiltrating rural Noyyal Basin borewells degrades groundwater clarity, taste, and suitability for everyday household consumption.</p>
+                </div>
+              </div>
+              <div class="problem-point">
+                <div class="point-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                </div>
+                <div>
+                  <h4>Lack of Smart Safety Assurance</h4>
+                  <p>Low-cost passive filters provide no real-time feedback when media saturates or inlet water quality spikes unexpectedly.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="problem-image-card">
+            <img src="assets/noyyal-water.jpg" alt="Atmospheric view of shallow river bend and agricultural banks representing water quality stress in rural South Indian basins" />
+            <div class="problem-image-note">
+              <span>Rural Noyyal Basin Water Stress Context</span>
+              <span class="status-pill context">Illustrative Photo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-cards-3 reveal">
+          <article class="stat-card stat-warn">
+            <div class="stat-card-top">
+              <span class="status-pill context">Local Field Context</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+            </div>
+            <div class="stat-value" data-counter data-target="1200" data-comma="true" data-suffix="+ ppm">1,200+ ppm</div>
+            <div class="stat-label">TDS in Local Borewells</div>
+            <p class="stat-desc">Elevated total dissolved solids observed across borewell sources impacted by textile runoff in surrounding rural areas.</p>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-card-top">
+              <span class="status-pill context">Regional Context</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0c648f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="stat-value" data-counter data-target="15000" data-comma="true" data-suffix="+">15,000+</div>
+            <div class="stat-label">Peri-Urban Residents Affected</div>
+            <p class="stat-desc">Community members exposed to unreliable groundwater quality and high recurring costs for packaged drinking water.</p>
+          </article>
+
+          <article class="stat-card stat-global">
+            <div class="stat-card-top">
+              <span class="status-pill context">Global SDG 6 Context</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="stat-value" data-counter data-target="2.1" data-decimals="1" data-suffix="B">2.1B</div>
+            <div class="stat-label">People Globally Lack Safe Water</div>
+            <p class="stat-desc">Reflecting the global urgency of United Nations Sustainable Development Goal 6 for accessible, safely managed drinking water.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROPOSED SOLUTION -->
+    <section class="section section-aqua" id="solution">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow eyebrow-green">Our Proposed Solution</span>
+          <h2 class="section-title">Solar-Assisted Moringa Biochar Filter with Smart Safety Shutoff</h2>
+          <p class="section-lead">
+            AquaPure unites biodegradable, locally sourced plant filtration media with an affordable ESP32 IoT monitoring layer—delivering passive purification with automated water-quality gating and zero reject water.
+          </p>
+        </div>
+
+        <div class="solution-layout reveal">
+          <div class="solution-media-stack">
+            <div class="solution-photo-main">
+              <img src="assets/moringa-biochar.jpg" alt="Borosilicate glass dishes containing Moringa seed powder, dark porous activated coconut biochar granules, and crystal-clear water" />
+            </div>
+            <div class="solution-stage-strip">
+              <div class="stage-mini-card">
+                <div class="stage-num">STAGE 01</div>
+                <h4>Moringa Coagulation</h4>
+                <p>Seed powder binds fine suspended turbidity particles naturally.</p>
+              </div>
+              <div class="stage-mini-card">
+                <div class="stage-num">STAGE 02</div>
+                <h4>Coconut Biochar</h4>
+                <p>Porous activated carbon adsorbs color, odor, and trace organics.</p>
+              </div>
+              <div class="stage-mini-card">
+                <div class="stage-num">STAGE 03</div>
+                <h4>IoT Quality Gate</h4>
+                <p>ESP32 validates sensor readings before opening the outlet valve.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="features-grid-6">
+            <div class="feature-card">
+              <div class="feature-icon green" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3>Three-Stage Natural Filtration</h3>
+              <p>Modular vertical PVC chambers sequence physical settling, natural coagulation, and porous biochar adsorption with zero chemical additives.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon green" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              </div>
+              <h3>Moringa Seed Powder</h3>
+              <p>Naturally occurring cationic proteins in crushed Moringa seeds flocculate suspended silt and colloids for rapid clarity improvement.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h.01M12 8h.01M16 12h.01M12 16h.01M9.5 9.5h.01M14.5 14.5h.01"/></svg>
+              </div>
+              <h3>Activated Coconut Biochar</h3>
+              <p>High-surface-area biodegradable carbon made from agricultural coconut shells captures dissolved organics, odor compounds, and fine residue.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+              </div>
+              <h3>ESP32-Based Smart Monitoring</h3>
+              <p>Reads inline TDS, pH, and turbidity sensors continuously, comparing live water metrics against predefined threshold limits.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3>Automatic Solenoid Valve Shutoff</h3>
+              <p>Hardware fail-safe control opens output only when quality checks pass and snaps shut automatically if unsafe readings occur.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon green" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+              </div>
+              <h3>Solar-Assisted Operation</h3>
+              <p>Compact solar power keeps the low-voltage sensing electronics and solenoid valve running reliably in areas with intermittent grid access.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW IT WORKS -->
+    <section class="section section-dark" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow-dark">System Workflow</span>
+          <h2 class="section-title">How AquaPure Works — End to End</h2>
+          <p class="section-lead">
+            Explore the animated filtration and IoT safety shutoff loop below. Toggle between safe operating flow and unsafe threshold trigger, or click any step or block to inspect that stage.
+          </p>
+        </div>
+
+        <div class="flow-controls-bar reveal">
+          <div class="flow-mode-toggle" role="group" aria-label="Flow diagram simulation mode">
+            <button type="button" class="flow-mode-btn active-safe" id="btnSafeMode">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+              Safe Quality — Valve Open
+            </button>
+            <button type="button" class="flow-mode-btn" id="btnUnsafeMode">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              Unsafe Quality — Auto-Shutoff
+            </button>
+          </div>
+          <span class="status-pill dark-target">Interactive Flow Diagram</span>
+        </div>
+
+        <!-- Animated SVG Flow Diagram -->
+        <div class="flow-diagram-shell reveal">
+          <svg class="flow-svg" viewBox="0 0 1120 260" role="img" aria-label="Animated flow diagram showing contaminated water entering Moringa and biochar chambers, being monitored by ESP32 sensors for TDS, pH, and turbidity, and controlled by an automatic solenoid valve.">
+            <defs>
+              <linearGradient id="pipeBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#f59e0b" />
+                <stop offset="100%" stop-color="#22c7e0" />
+              </linearGradient>
+              <linearGradient id="pipeClean" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#22c7e0" />
+                <stop offset="100%" stop-color="#34d399" />
+              </linearGradient>
+            </defs>
+
+            <!-- Connecting Pipes -->
+            <path class="flow-path" d="M 160 115 L 222 115" stroke="rgba(245,158,11,0.35)" />
+            <path class="flow-dash" d="M 160 115 L 222 115" stroke="#fbbf24" />
+
+            <path class="flow-path" d="M 412 115 L 474 115" stroke="rgba(34,199,224,0.35)" />
+            <path class="flow-dash" d="M 412 115 L 474 115" stroke="#22c7e0" />
+
+            <path class="flow-path" d="M 664 115 L 726 115" stroke="rgba(34,199,224,0.35)" />
+            <path class="flow-dash" d="M 664 115 L 726 115" stroke="#67dff0" />
+
+            <!-- Output Pipe Controlled by Valve -->
+            <path id="outletPipeBase" class="flow-path" d="M 886 115 L 950 115" stroke="rgba(16,185,129,0.45)" />
+            <path id="outletPipeDash" class="flow-dash" d="M 886 115 L 950 115" stroke="#6ee7b7" />
+
+            <!-- Signal Link from Sensor Array to ESP32 Decision & Valve -->
+            <path id="alertPulseLine" d="M 569 170 L 569 212 L 806 212 L 806 168" fill="none" stroke="#22c7e0" stroke-width="2.5" stroke-dasharray="6 6" />
+            <circle cx="569" cy="212" r="4" fill="#22c7e0" />
+            <text x="688" y="232" text-anchor="middle" fill="rgba(186,230,253,0.85)" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">ESP32 THRESHOLD CONTROL SIGNAL</text>
+
+            <!-- Solar Power Indicator -->
+            <rect x="492" y="14" width="154" height="28" rx="14" fill="rgba(16,185,129,0.16)" stroke="rgba(52,211,153,0.45)" />
+            <text x="569" y="32" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">SOLAR POWER ASSIST</text>
+            <line x1="569" y1="42" x2="569" y2="62" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4" />
+
+            <!-- NODE 1: Contaminated Inlet -->
+            <g class="flow-node" data-step="1" tabindex="0" role="button" aria-label="Step 1: Contaminated water inlet">
+              <rect class="node-box" x="18" y="64" width="142" height="102" rx="16" fill="#0f2c42" stroke="rgba(245,158,11,0.55)" stroke-width="1.8" />
+              <text x="89" y="88" text-anchor="middle" fill="#fcd34d" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">STEP 01</text>
+              <text x="89" y="114" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Raw Inlet</text>
+              <text x="89" y="135" text-anchor="middle" fill="rgba(226,243,250,0.75)" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Borewell water</text>
+              <text x="89" y="150" text-anchor="middle" fill="rgba(226,243,250,0.75)" font-family="Plus Jakarta Sans, sans-serif" font-size="11">enters chamber</text>
+            </g>
+
+            <!-- NODE 2: Moringa + Biochar Chambers -->
+            <g class="flow-node" data-step="2" tabindex="0" role="button" aria-label="Step 2: Moringa and biochar filtration chambers">
+              <rect class="node-box" x="224" y="64" width="188" height="102" rx="16" fill="#0d3540" stroke="rgba(52,211,153,0.55)" stroke-width="1.8" />
+              <text x="318" y="88" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">STEP 02</text>
+              <text x="318" y="114" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Bio-Filtration</text>
+              <!-- Mini three column bars -->
+              <rect x="255" y="126" width="32" height="24" rx="4" fill="#d9c6a5" opacity="0.85" />
+              <rect x="302" y="126" width="32" height="24" rx="4" fill="#1e293b" stroke="#64748b" stroke-width="1" />
+              <rect x="349" y="126" width="32" height="24" rx="4" fill="#22c7e0" opacity="0.72" />
+              <text x="271" y="160" text-anchor="middle" fill="rgba(226,243,250,0.75)" font-family="JetBrains Mono, monospace" font-size="9">MOR</text>
+              <text x="318" y="160" text-anchor="middle" fill="rgba(226,243,250,0.75)" font-family="JetBrains Mono, monospace" font-size="9">BIO</text>
+              <text x="365" y="160" text-anchor="middle" fill="rgba(226,243,250,0.75)" font-family="JetBrains Mono, monospace" font-size="9">CLR</text>
+            </g>
+
+            <!-- NODE 3 & 4: ESP32 Sensor Array -->
+            <g class="flow-node" data-step="3" tabindex="0" role="button" aria-label="Step 3 and 4: ESP32 sensor monitoring and threshold check">
+              <rect class="node-box" x="476" y="64" width="188" height="102" rx="16" fill="#0b3152" stroke="rgba(34,199,224,0.65)" stroke-width="1.8" />
+              <circle id="sensorStatusDot" cx="642" cy="84" r="6" fill="#34d399" />
+              <text x="562" y="88" text-anchor="middle" fill="#67dff0" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">STEPS 03–04</text>
+              <text x="570" y="114" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">ESP32 Sensors</text>
+              <rect x="494" y="128" width="46" height="22" rx="6" fill="rgba(34,199,224,0.18)" />
+              <text x="517" y="143" text-anchor="middle" fill="#e0f7fc" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">TDS</text>
+              <rect x="547" y="128" width="46" height="22" rx="6" fill="rgba(34,199,224,0.18)" />
+              <text x="570" y="143" text-anchor="middle" fill="#e0f7fc" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">pH</text>
+              <rect x="600" y="128" width="46" height="22" rx="6" fill="rgba(34,199,224,0.18)" />
+              <text x="623" y="143" text-anchor="middle" fill="#e0f7fc" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">NTU</text>
+            </g>
+
+            <!-- NODE 5/6: Solenoid Valve -->
+            <g class="flow-node" data-step="5" tabindex="0" role="button" aria-label="Step 5 and 6: Automatic solenoid valve control">
+              <rect id="valveBodyRect" class="node-box" x="728" y="64" width="158" height="102" rx="16" fill="#065f46" stroke="#34d399" stroke-width="2" />
+              <text x="807" y="88" text-anchor="middle" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">STEPS 05–06</text>
+              <text x="807" y="114" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Solenoid Valve</text>
+              <text id="valveBadgeText" x="807" y="142" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="800">VALVE OPEN</text>
+            </g>
+
+            <!-- OUTPUT NODE -->
+            <g class="flow-node" data-step="5" tabindex="0" role="button" aria-label="Filtered water output status">
+              <rect id="outputNodeRect" class="node-box" x="952" y="64" width="150" height="102" rx="16" fill="#0d2f45" stroke="#34d399" stroke-width="1.8" />
+              <text x="1027" y="92" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">OUTLET</text>
+              <text x="1027" y="118" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Water Gate</text>
+              <text id="outputNodeSub" x="1027" y="142" text-anchor="middle" fill="#a7f3d0" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Filtered Output Active</text>
+            </g>
+          </svg>
+
+          <div class="flow-status-banner" id="flowStatusBanner">
+            <span id="flowStatusText">Stage 5 — Valve Open (Safe): Only when all required quality conditions are met does the solenoid valve open for output.</span>
+            <strong id="flowValveLabel" style="font-family:var(--font-mono);font-size:0.8rem;">SOLENOID: OPEN</strong>
+          </div>
+        </div>
+
+        <!-- 6 Exact Working Steps -->
+        <div class="steps-grid reveal">
+          <button type="button" class="step-card" data-step="1">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 01</span>
+              <span class="step-tag">INTAKE</span>
+            </div>
+            <h3>Contaminated Water Enters</h3>
+            <p>Raw groundwater carrying suspended solids and textile-runoff contaminants enters the filtration system inlet.</p>
+          </button>
+
+          <button type="button" class="step-card" data-step="2">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 02</span>
+              <span class="step-tag">BIO-MEDIA</span>
+            </div>
+            <h3>Natural Chamber Filtration</h3>
+            <p>Water passes through the natural Moringa seed powder and activated coconut biochar filtration chambers.</p>
+          </button>
+
+          <button type="button" class="step-card" data-step="3">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 03</span>
+              <span class="step-tag">SENSING</span>
+            </div>
+            <h3>Real-Time Sensor Monitoring</h3>
+            <p>ESP32-connected sensors continuously monitor TDS, pH, and turbidity levels after filtration.</p>
+          </button>
+
+          <button type="button" class="step-card" data-step="4">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 04</span>
+              <span class="step-tag">EVALUATION</span>
+            </div>
+            <h3>Safety Threshold Check</h3>
+            <p>The system checks live water quality readings against predefined safety thresholds in firmware.</p>
+          </button>
+
+          <button type="button" class="step-card active" data-step="5">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 05</span>
+              <span class="step-tag">PASS</span>
+            </div>
+            <h3>Conditional Valve Opening</h3>
+            <p>The solenoid valve opens only when all required water quality conditions are met.</p>
+          </button>
+
+          <button type="button" class="step-card" data-step="6">
+            <div class="step-num-row">
+              <span class="step-badge">STEP 06</span>
+              <span class="step-tag">FAIL-SAFE</span>
+            </div>
+            <h3>Automatic Safety Shutoff</h3>
+            <p>If water quality is unsafe, the system automatically shuts off the solenoid valve to prevent discharge.</p>
+          </button>
+        </div>
+
+        <!-- Interactive Threshold Logic Simulator (Clearly Illustrative) -->
+        <div class="sim-panel reveal">
+          <div class="sim-header">
+            <div>
+              <h3 style="font-size:1.12rem;font-weight:800;color:#fff;">Try the ESP32 Safety Threshold Logic</h3>
+              <p style="font-size:0.84rem;color:rgba(226,243,250,0.72);">Adjust sliders to see how the microcontroller evaluates inputs before permitting valve flow.</p>
+            </div>
+            <span class="status-pill illustrative">Illustrative Logic Simulator</span>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-sliders">
+              <div class="slider-row">
+                <label for="simTurbidity">
+                  Turbidity (target: &lt; 1.0 NTU)
+                  <span class="mono-val" id="simTurbVal">0.72 NTU</span>
+                </label>
+                <input class="sim-range" type="range" id="simTurbidity" min="0.1" max="5.0" step="0.02" value="0.72" />
+              </div>
+
+              <div class="slider-row">
+                <label for="simPh">
+                  pH Level (target: 6.5–8.5)
+                  <span class="mono-val" id="simPhVal">7.3</span>
+                </label>
+                <input class="sim-range" type="range" id="simPh" min="4.5" max="10.5" step="0.1" value="7.3" />
+              </div>
+
+              <div class="slider-row">
+                <label for="simTds">
+                  TDS Input (demo cutoff: ≤ 500 ppm)
+                  <span class="mono-val" id="simTdsVal">320 ppm</span>
+                </label>
+                <input class="sim-range" type="range" id="simTds" min="100" max="1200" step="10" value="320" />
+              </div>
+            </div>
+
+            <div class="sim-result-box" id="simResultBox">
+              <div class="sim-valve-indicator" id="simValveIndicator">LOGIC OUTPUT: PASS</div>
+              <div class="sim-valve-state" id="simValveState">Valve Open — Flow Permitted</div>
+              <p class="sim-reason" id="simReason">
+                All illustrative conditions are within range. In the prototype, the ESP32 keeps the solenoid valve open for output.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HARDWARE & TECHNOLOGY -->
+    <section class="section section-surface" id="hardware">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Hardware &amp; Technology</span>
+          <h2 class="section-title">Modular Components Built for Low-Cost Reliability</h2>
+          <p class="section-lead">
+            Every element inside AquaPure combines accessible IoT electronics with biodegradable filtration materials and solar-assisted DC power.
+          </p>
+        </div>
+
+        <div class="hw-filters reveal" role="group" aria-label="Filter hardware components">
+          <button type="button" class="filter-btn active" data-filter="all">All Components (9)</button>
+          <button type="button" class="filter-btn" data-filter="iot">IoT &amp; Sensing (5)</button>
+          <button type="button" class="filter-btn" data-filter="media">Natural Media (2)</button>
+          <button type="button" class="filter-btn" data-filter="structure">Structure &amp; Power (2)</button>
+        </div>
+
+        <div class="hw-grid reveal">
+          <article class="hw-card" data-category="iot">
+            <div class="hw-media contain-clean">
+              <img src="assets/comp-esp32.jpg" alt="ESP32 microcontroller board" />
+              <span class="hw-cat-tag">IoT Core</span>
+            </div>
+            <div class="hw-body">
+              <h3>ESP32 Microcontroller</h3>
+              <p>Dual-core low-power microcontroller that samples water quality sensors, evaluates safety thresholds, and triggers the solenoid valve.</p>
+              <div class="hw-spec"><span>Control &amp; Logic</span><span>Arduino IDE</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="iot">
+            <div class="hw-media contain-clean">
+              <img src="assets/comp-tds.jpg" alt="Stainless steel TDS conductivity sensor probe" />
+              <span class="hw-cat-tag">Sensor</span>
+            </div>
+            <div class="hw-body">
+              <h3>TDS Sensor</h3>
+              <p>Measures total dissolved solids (in ppm) to monitor ionic mineral and runoff loading passing through the filtration unit.</p>
+              <div class="hw-spec"><span>Dissolved Solids</span><span>Inline Probe</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="iot">
+            <div class="hw-media contain-clean">
+              <img src="assets/comp-ph.jpg" alt="Glass-bulb pH sensor probe" />
+              <span class="hw-cat-tag">Sensor</span>
+            </div>
+            <div class="hw-body">
+              <h3>pH Sensor</h3>
+              <p>Tracks water acidity and alkalinity continuously to verify output stays inside the 6.5–8.5 target operating band.</p>
+              <div class="hw-spec"><span>Target Band</span><span>6.5 – 8.5 pH</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="iot">
+            <div class="hw-media contain-clean">
+              <img src="assets/comp-turbidity.jpg" alt="Optical turbidity sensor fork module" />
+              <span class="hw-cat-tag">Sensor</span>
+            </div>
+            <div class="hw-body">
+              <h3>Turbidity Sensor</h3>
+              <p>Uses optical light scattering to detect cloudiness and suspended particulate matter against the below-1 NTU threshold.</p>
+              <div class="hw-spec"><span>Target Limit</span><span>&lt; 1.0 NTU</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="iot">
+            <div class="hw-media contain-clean">
+              <img src="assets/solenoid-valve.jpg" alt="12V brass and blue inline electric solenoid water valve" />
+              <span class="hw-cat-tag">Actuator</span>
+            </div>
+            <div class="hw-body">
+              <h3>Solenoid Valve</h3>
+              <p>Electromechanically controlled shutoff valve actuated by the ESP32 to open safe discharge or stop unsafe water flow rapidly.</p>
+              <div class="hw-spec"><span>Observed Shutoff</span><span>1.4 sec</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="media">
+            <div class="hw-media">
+              <img src="assets/comp-moringa.jpg" alt="Moringa oleifera seed powder in borosilicate glass dish" />
+              <span class="hw-cat-tag">Natural Media</span>
+            </div>
+            <div class="hw-body">
+              <h3>Moringa Seed Powder</h3>
+              <p>Biodegradable plant-based coagulant that binds suspended fine particulates and colloids without synthetic flocculants.</p>
+              <div class="hw-spec"><span>Eco Media</span><span>Biodegradable</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="media">
+            <div class="hw-media">
+              <img src="assets/comp-biochar.jpg" alt="Porous activated coconut shell biochar granules" />
+              <span class="hw-cat-tag">Natural Media</span>
+            </div>
+            <div class="hw-body">
+              <h3>Activated Coconut Biochar</h3>
+              <p>High-porosity carbon media derived from coconut shells to adsorb color, odor, and organic impurities naturally.</p>
+              <div class="hw-spec"><span>Adsorption Stage</span><span>Low-Cost Carbon</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="structure">
+            <div class="hw-media">
+              <img src="assets/pvc-chambers.jpg" alt="Three vertical cylindrical food-grade PVC filtration chambers" />
+              <span class="hw-cat-tag">Structure</span>
+            </div>
+            <div class="hw-body">
+              <h3>Food-Grade PVC Filtration Chambers</h3>
+              <p>Three-column vertical housing designed in Fusion 360 to keep media layers modular, sealed, and simple to service or replace.</p>
+              <div class="hw-spec"><span>3-Column Layout</span><span>Fusion 360 CAD</span></div>
+            </div>
+          </article>
+
+          <article class="hw-card" data-category="structure">
+            <div class="hw-media">
+              <img src="assets/solar-panel.jpg" alt="Compact monocrystalline solar panel on brushed aluminum mount" />
+              <span class="hw-cat-tag">Power</span>
+            </div>
+            <div class="hw-body">
+              <h3>Solar Power Assistance</h3>
+              <p>Compact solar module supports low-voltage ESP32 sensing and valve control in rural settings without constant grid power.</p>
+              <div class="hw-spec"><span>Off-Grid Support</span><span>Renewable Assist</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TESTING & VALIDATION RESULTS -->
+    <section class="section" id="results">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow-green">Testing &amp; Validation Results</span>
+          <h2 class="section-title">Prototype Performance Dashboard</h2>
+          <p class="section-lead">
+            Observed bench-prototype readings evaluated against initial design targets. Figures below report only measured parameters from our prototype validation phase.
+          </p>
+        </div>
+
+        <!-- 3 Highlight Cards -->
+        <div class="highlight-strip-3 reveal">
+          <div class="highlight-card">
+            <span class="status-pill dark-observed">Observed Result</span>
+            <div class="highlight-val" data-counter data-target="96.4" data-decimals="1" data-suffix="%">96.4%</div>
+            <div class="highlight-title">Clarity Improvement</div>
+            <p class="highlight-note">Measured turbidity reduction across prototype filtration test runs.</p>
+          </div>
+
+          <div class="highlight-card bio">
+            <span class="status-pill dark-observed">System Architecture</span>
+            <div class="highlight-val">Zero</div>
+            <div class="highlight-title">Reject Water</div>
+            <p class="highlight-note">Unlike pressure-driven RO membranes, gravity bio-filtration produces no brine stream.</p>
+          </div>
+
+          <div class="highlight-card">
+            <span class="status-pill dark-observed">Observed Result</span>
+            <div class="highlight-val" data-counter data-target="1.4" data-decimals="1" data-suffix=" sec">1.4 sec</div>
+            <div class="highlight-title">Automatic Safety Shutoff</div>
+            <p class="highlight-note">Rapid solenoid valve cutoff beating the under-2-second design target.</p>
+          </div>
+        </div>
+
+        <!-- Comparison Table + Prototype Summary -->
+        <div class="results-dashboard-grid reveal">
+          <div class="panel-card">
+            <div class="panel-header">
+              <h3>Expected vs. Observed Prototype Readings</h3>
+              <span class="status-pill observed">Prototype Verified</span>
+            </div>
+            <div class="results-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Parameter</th>
+                    <th>Expected Target</th>
+                    <th>Observed Result</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Turbidity</strong></td>
+                    <td class="mono-strong">Below 1 NTU</td>
+                    <td class="mono-strong" style="color:var(--bio-700);">0.72 NTU</td>
+                    <td><span class="status-pill observed">Within Target</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>pH</strong></td>
+                    <td class="mono-strong">6.5–8.5</td>
+                    <td class="mono-strong" style="color:var(--bio-700);">7.3</td>
+                    <td><span class="status-pill observed">Within Range</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Auto-shutoff</strong></td>
+                    <td class="mono-strong">Below 2 sec</td>
+                    <td class="mono-strong" style="color:var(--bio-700);">1.4 sec</td>
+                    <td><span class="status-pill observed">Within Target</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-card" style="display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,#f2fbfd 0%,#ecfdf5 100%);">
+            <div>
+              <div class="panel-header" style="margin-bottom:12px;">
+                <h3>Clarity Improvement Visual</h3>
+                <span class="status-pill observed">Observed</span>
+              </div>
+              <p style="font-size:0.88rem;color:var(--slate-600);margin-bottom:16px;">
+                Moringa natural coagulation paired with porous coconut biochar achieved strong visible particulate reduction in our bench prototype.
+              </p>
+            </div>
+            <div class="donut-wrap">
+              <div class="donut-container">
+                <svg class="donut-svg" viewBox="0 0 140 140" role="img" aria-label="Donut chart showing 96.4% clarity improvement">
+                  <defs>
+                    <linearGradient id="clarityGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#0ea5c6" />
+                      <stop offset="100%" stop-color="#10b981" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="donut-bg" cx="70" cy="70" r="60" />
+                  <circle class="donut-progress" cx="70" cy="70" r="60" data-percent="96.4" />
+                </svg>
+                <div class="donut-center">
+                  <div class="pct">96.4%</div>
+                  <div class="lbl">Clarity Gain</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parameter Charts Row -->
+        <div class="charts-row reveal">
+          <div class="chart-card">
+            <h4>Turbidity (Lower is Better)</h4>
+            <p class="chart-sub">Target threshold vs. observed prototype reading</p>
+            <div class="bar-group">
+              <div>
+                <div class="bar-item-head">
+                  <span>Expected Limit</span>
+                  <span class="mono-strong">&lt; 1.00 NTU</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill target-bar" data-width="100"></div>
+                </div>
+              </div>
+              <div>
+                <div class="bar-item-head">
+                  <span>Observed Prototype</span>
+                  <span class="mono-strong" style="color:var(--bio-700);">0.72 NTU</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill observed-bar" data-width="72"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <h4>pH Balance Scale (0–14)</h4>
+            <p class="chart-sub">Observed 7.3 sits centered in the 6.5–8.5 band</p>
+            <div class="ph-meter-wrap">
+              <div class="ph-scale-bar">
+                <div class="ph-safe-band" title="Target band: 6.5–8.5"></div>
+                <div class="ph-marker">7.3 pH</div>
+              </div>
+              <div class="ph-ticks">
+                <span>0 Acidic</span>
+                <span>6.5–8.5 Target</span>
+                <span>14 Alkaline</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <h4>Auto-Shutoff Latency (Faster is Better)</h4>
+            <p class="chart-sub">Valve cutoff time upon unsafe threshold trigger</p>
+            <div class="bar-group">
+              <div>
+                <div class="bar-item-head">
+                  <span>Expected Max</span>
+                  <span class="mono-strong">&lt; 2.0 sec</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill target-bar" data-width="100"></div>
+                </div>
+              </div>
+              <div>
+                <div class="bar-item-head">
+                  <span>Observed Prototype</span>
+                  <span class="mono-strong" style="color:var(--bio-700);">1.4 sec</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill observed-bar" data-width="70"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="disclaimer-box reveal" role="note">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong>Prototype Validation Notice:</strong> The values above reflect early-stage prototype testing only. <strong>AquaPure Smart Bio-Filter is not yet certified for drinking-water safety</strong> and requires accredited microbiological, heavy-metal, and long-term endurance testing before any human-consumption deployment.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. EXISTING SOLUTIONS COMPARISON -->
+    <section class="section section-surface" id="comparison">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Technology Landscape</span>
+          <h2 class="section-title">How AquaPure Compares to Existing Approaches</h2>
+          <p class="section-lead">
+            A balanced look at strengths and trade-offs across common household water treatment methods versus AquaPure's hybrid bio-IoT architecture.
+          </p>
+        </div>
+
+        <div class="comparison-card reveal">
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Treatment Method</th>
+                  <th>Key Strength</th>
+                  <th>Primary Limitation</th>
+                  <th>Smart Sensing &amp; Shutoff</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="comp-name">Reverse Osmosis (RO)</div>
+                  </td>
+                  <td>High heavy-metal removal.</td>
+                  <td>Wastes water and requires continuous power.</td>
+                  <td><span class="comp-pill mid">Power Dependent</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="comp-name">Chemical Chlorination</div>
+                  </td>
+                  <td>Low upfront cost.</td>
+                  <td>Limitations in removing heavy metals.</td>
+                  <td><span class="comp-pill low">No Auto Monitoring</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="comp-name">Basic Ceramic Filters</div>
+                  </td>
+                  <td>No electricity required.</td>
+                  <td>Lack smart sensing or automatic cutoff.</td>
+                  <td><span class="comp-pill low">None</span></td>
+                </tr>
+                <tr class="aquapure-row">
+                  <td>
+                    <div class="comp-name">
+                      <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#0ea5c6,#10b981);"></span>
+                      AquaPure Smart Bio-Filter
+                    </div>
+                  </td>
+                  <td>Natural bio-filtration with biodegradable media &amp; zero reject water.</td>
+                  <td>Prototype stage; requires formal safety certification &amp; cartridge life validation.</td>
+                  <td><span class="comp-pill good">IoT Monitoring + Auto-Shutoff</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. OBJECTIVES -->
+    <section class="section" id="objectives">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Measurable Objectives</span>
+          <h2 class="section-title">Design Targets vs. Prototype Progress</h2>
+          <p class="section-lead">
+            Clear separation between what our engineering roadmap aims to achieve at unit maturity and what has already been observed in our current prototype.
+          </p>
+        </div>
+
+        <div class="objectives-grid reveal">
+          <article class="obj-card">
+            <div>
+              <span class="status-pill target" style="margin-bottom:12px;">Design Target</span>
+              <div class="obj-metric">&lt; 1 NTU</div>
+              <div class="obj-title">Output Turbidity</div>
+            </div>
+            <div class="obj-status-box">
+              <span class="status-pill observed">Achieved</span>
+              <span>Observed <strong>0.72 NTU</strong> in prototype testing.</span>
+            </div>
+          </article>
+
+          <article class="obj-card">
+            <div>
+              <span class="status-pill target" style="margin-bottom:12px;">Design Target</span>
+              <div class="obj-metric">&gt; 95%</div>
+              <div class="obj-title">Turbidity Removal</div>
+            </div>
+            <div class="obj-status-box">
+              <span class="status-pill observed">Achieved</span>
+              <span>Observed <strong>96.4%</strong> clarity improvement.</span>
+            </div>
+          </article>
+
+          <article class="obj-card">
+            <div>
+              <span class="status-pill target" style="margin-bottom:12px;">Design Target</span>
+              <div class="obj-metric">20 L/hr</div>
+              <div class="obj-title">Filtration Flow Output</div>
+            </div>
+            <div class="obj-status-box">
+              <span class="status-pill illustrative">Target Only</span>
+              <span>No certified flow-rate measurement reported yet.</span>
+            </div>
+          </article>
+
+          <article class="obj-card">
+            <div>
+              <span class="status-pill target" style="margin-bottom:12px;">Design Target</span>
+              <div class="obj-metric">&lt; $25</div>
+              <div class="obj-title">Target Unit Cost</div>
+            </div>
+            <div class="obj-status-box">
+              <span class="status-pill illustrative">Cost Goal</span>
+              <span>BOM optimization goal for affordable rural deployment.</span>
+            </div>
+          </article>
+
+          <article class="obj-card">
+            <div>
+              <span class="status-pill target" style="margin-bottom:12px;">Design Target</span>
+              <div class="obj-metric">&le; 2 sec</div>
+              <div class="obj-title">Automatic Valve Shutoff</div>
+            </div>
+            <div class="obj-status-box">
+              <span class="status-pill observed">Achieved</span>
+              <span>Observed <strong>1.4 sec</strong> cutoff response.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. SUSTAINABILITY & SOCIAL IMPACT -->
+    <section class="section section-dark" id="impact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow-dark">Sustainability &amp; Social Impact</span>
+          <h2 class="section-title">Aligned with UN Sustainable Development Goals</h2>
+          <p class="section-lead">
+            Designed for community resilience—pairing zero-waste natural filtration with low-energy IoT protection to advance clean water, health, and climate action.
+          </p>
+        </div>
+
+        <div class="impact-hero-grid reveal">
+          <div class="impact-photo">
+            <img src="assets/solar-station.jpg" alt="Compact solar-assisted water filtration station dispensing clear water in a sunlit rural South Indian village courtyard" />
+          </div>
+
+          <div class="sdg-cards-3">
+            <article class="sdg-card">
+              <div class="sdg-square sdg6" aria-hidden="true">
+                <span class="num">6</span>
+                <span class="lbl">SDG</span>
+              </div>
+              <div>
+                <h3>SDG 6 – Clean Water and Sanitation</h3>
+                <p>Targets safe, accessible, and zero-reject-water filtration tailored to rural and peri-urban households facing groundwater stress.</p>
+              </div>
+            </article>
+
+            <article class="sdg-card">
+              <div class="sdg-square sdg3" aria-hidden="true">
+                <span class="num">3</span>
+                <span class="lbl">SDG</span>
+              </div>
+              <div>
+                <h3>SDG 3 – Good Health and Well-being</h3>
+                <p>Adds automated sensor-driven shutoff checks intended to lower exposure to contaminated water sources over time.</p>
+              </div>
+            </article>
+
+            <article class="sdg-card">
+              <div class="sdg-square sdg13" aria-hidden="true">
+                <span class="num">13</span>
+                <span class="lbl">SDG</span>
+              </div>
+              <div>
+                <h3>SDG 13 – Climate Action</h3>
+                <p>Solar-assisted operation and biodegradable coconut-shell biochar minimize electricity dependence and plastic/chemical waste.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="impact-metrics-5 reveal">
+          <div class="impact-metric-tile bio">
+            <span class="status-pill dark-target">Projected Target</span>
+            <div class="impact-metric-num">80%</div>
+            <p>Target reduction in waterborne illness risk with validated safe deployment.</p>
+          </div>
+
+          <div class="impact-metric-tile bio">
+            <span class="status-pill dark-observed">Design Property</span>
+            <div class="impact-metric-num">Zero</div>
+            <p>Zero reject water wasted during gravity-driven bio-filtration.</p>
+          </div>
+
+          <div class="impact-metric-tile bio">
+            <span class="status-pill dark-observed">Material Property</span>
+            <div class="impact-metric-num">100%</div>
+            <p>Biodegradable Moringa and coconut biochar filtration media core.</p>
+          </div>
+
+          <div class="impact-metric-tile">
+            <span class="status-pill dark-target">Projected Savings</span>
+            <div class="impact-metric-num">$180</div>
+            <p>Estimated annual household savings compared to recurring water expenses.</p>
+          </div>
+
+          <div class="impact-metric-tile">
+            <span class="status-pill dark-target">Projected Reach</span>
+            <div class="impact-metric-num">500+</div>
+            <p>Potential rural families served per community pilot rollout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. DEVELOPMENT JOURNEY -->
+    <section class="section section-aqua" id="journey">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Development Journey</span>
+          <h2 class="section-title">From Field Observation to Smart Prototype</h2>
+          <p class="section-lead">
+            A five-phase engineering process grounded in local borewell sampling, community interviews, CAD modeling, and iterative threshold calibration.
+          </p>
+        </div>
+
+        <div class="timeline-horizontal reveal">
+          <div class="timeline-step">
+            <div class="timeline-dot">01</div>
+            <div class="timeline-card">
+              <h3>Identify Problem</h3>
+              <p>Sampled 12 village borewells to observe water quality issues tied to regional runoff.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-dot">02</div>
+            <div class="timeline-card">
+              <h3>Field Survey</h3>
+              <p>Interviewed 50 local families to understand daily water access, cost pressures, and trust factors.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-dot">03</div>
+            <div class="timeline-card">
+              <h3>CAD Design</h3>
+              <p>Modeled a compact three-column flow unit to balance residence time and serviceability.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-dot">04</div>
+            <div class="timeline-card">
+              <h3>Build Prototype</h3>
+              <p>Assembled the food-grade PVC chambers, natural media layers, and ESP32 sensing core.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-dot">05</div>
+            <div class="timeline-card">
+              <h3>Test &amp; Refine</h3>
+              <p>Calibrated sensor thresholds and verified solenoid valve shutoff response timing.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tools-strip reveal">
+          <span class="tools-label">Tools &amp; Platforms Used:</span>
+          <span class="tool-chip">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0c648f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            Fusion 360
+          </span>
+          <span class="tool-chip">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Arduino IDE
+          </span>
+          <span class="tool-chip">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0ea5c6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+            ESP32
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. OUR TEAM -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Team HYDROINNOVATORS</span>
+          <h2 class="section-title">Meet the Builders Behind AquaPure</h2>
+          <p class="section-lead">
+            An interdisciplinary student engineering team bridging AI &amp; Data Science with Computer Science to design practical clean-water hardware.
+          </p>
+        </div>
+
+        <div class="team-grid reveal">
+          <article class="team-card">
+            <div class="avatar-circle av-1" aria-hidden="true">KV</div>
+            <h3>Kasiviswanath</h3>
+            <span class="dept-badge">AIDS</span>
+            <p class="team-role">Team HYDROINNOVATORS • AI &amp; Data Science</p>
+          </article>
+
+          <article class="team-card">
+            <div class="avatar-circle av-2" aria-hidden="true">PD</div>
+            <h3>Priyadharshini</h3>
+            <span class="dept-badge cse">CSE</span>
+            <p class="team-role">Team HYDROINNOVATORS • Computer Science &amp; Engineering</p>
+          </article>
+
+          <article class="team-card">
+            <div class="avatar-circle av-3" aria-hidden="true">MN</div>
+            <h3>Manisha</h3>
+            <span class="dept-badge">AIDS</span>
+            <p class="team-role">Team HYDROINNOVATORS • AI &amp; Data Science</p>
+          </article>
+
+          <article class="team-card">
+            <div class="avatar-circle av-4" aria-hidden="true">SV</div>
+            <h3>Sivanesh</h3>
+            <span class="dept-badge cse">CSE</span>
+            <p class="team-role">Team HYDROINNOVATORS • Computer Science &amp; Engineering</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FUTURE SCOPE -->
+    <section class="section section-surface" id="future">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow eyebrow-green">Future Scope</span>
+          <h2 class="section-title">Scaling Toward Real-World Rural Deployment</h2>
+          <p class="section-lead">
+            Next steps focus on endurance validation, filtration optimization, formal certification testing, and cost-effective community pilots.
+          </p>
+        </div>
+
+        <div class="future-grid reveal">
+          <article class="future-card">
+            <div class="future-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9-4.03-9-9-4.97 0-9 4.03-9 9 0 4.97 4.03 9 9 9Z"/><path d="M12 8v8"/></svg>
+            </div>
+            <h3>500L+ Cartridge Life Development</h3>
+            <p>Extend media endurance and standardize swap-in cartridges for predictable household maintenance cycles.</p>
+          </article>
+
+          <article class="future-card">
+            <div class="future-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/><path d="m9 14 2 2 4-4"/></svg>
+            </div>
+            <h3>Improved Filtration Efficiency</h3>
+            <p>Refine Moringa-to-biochar layer ratios and run accredited heavy-metal and microbiological validation tests.</p>
+          </article>
+
+          <article class="future-card">
+            <div class="future-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+            </div>
+            <h3>Expansion to Rural Communities</h3>
+            <p>Partner with local community institutions to evaluate real-world pilot performance across high-TDS zones.</p>
+          </article>
+
+          <article class="future-card">
+            <div class="future-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
+            </div>
+            <h3>Affordable Large-Scale Deployment</h3>
+            <p>Move toward the under-$25 target unit cost through optimized fabrication and locally sourced filter media.</p>
+          </article>
+
+          <article class="future-card">
+            <div class="future-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3>Improved Real-Time Monitoring</h3>
+            <p>Enhance dashboard visibility for proactive cartridge-life reminders and water-quality trend tracking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. CONTACT & FOOTER -->
+  <footer class="footer-section" id="contact">
+    <img src="assets/water-clarity.jpg" alt="" class="footer-bg-photo" aria-hidden="true" />
+    <div class="container footer-content">
+      <div class="contact-grid reveal">
+        <div>
+          <span class="eyebrow eyebrow-dark">Questions &amp; Feedback</span>
+          <h2 class="thank-you-heading">Thank You for Exploring AquaPure</h2>
+          <p style="font-size:1.02rem;color:rgba(226,243,250,0.8);max-width:480px;line-height:1.7;margin-bottom:28px;">
+            We welcome suggestions from mentors, water-quality researchers, engineers, and community stakeholders as Team HYDROINNOVATORS continues refining the AquaPure Smart Bio-Filter prototype.
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="#results" class="btn btn-primary btn-sm">Review Prototype Results</a>
+            <a href="#how-it-works" class="btn btn-secondary-dark btn-sm">Interactive Flow Diagram</a>
+          </div>
+        </div>
+
+        <div class="feedback-card">
+          <h3>Share Questions or Feedback</h3>
+          <p class="sub">Interactive preview form — messages are acknowledged locally in your browser.</p>
+
+          <form class="form-grid" id="feedbackForm">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="fbName">Your Name</label>
+                <input type="text" id="fbName" placeholder="e.g., Dr. Ananya" required />
+              </div>
+              <div class="form-field">
+                <label for="fbRole">Interest / Role</label>
+                <select id="fbRole">
+                  <option>Researcher / Mentor</option>
+                  <option>Student / Collaborator</option>
+                  <option>Community Stakeholder</option>
+                  <option>General Feedback</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="fbEmail">Email (optional)</label>
+              <input type="email" id="fbEmail" placeholder="name@example.com" />
+            </div>
+
+            <div class="form-field">
+              <label for="fbMessage">Question or Suggestion</label>
+              <textarea id="fbMessage" rows="3" placeholder="Share ideas on filtration media, ESP32 calibration, or pilot design..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Submit Feedback Note
+            </button>
+            <div class="form-feedback-msg" id="formFeedbackMsg" role="status"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          <strong style="color:#fff;font-size:0.98rem;">AquaPure Smart Bio-Filter</strong>
+          <span style="margin:0 8px;opacity:0.4;">•</span>
+          <span>Team <strong style="color:#67dff0;">HYDROINNOVATORS</strong></span>
+          <div style="font-size:0.78rem;margin-top:4px;color:rgba(210,234,244,0.6);">
+            Prototype showcase for SDG 6. Not certified for drinking-water safety.
+          </div>
+        </div>
+
+        <div class="footer-sdg-pill">
+          <span class="num">SDG 6</span>
+          <span>Clean Water and Sanitation</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
